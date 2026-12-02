@@ -1,0 +1,1107 @@
+{
+  "name": "South Africa",
+  "slug": "south-africa",
+  "iso2": "ZA",
+  "accent": "#007749",
+  "capital": "Pretoria",
+  "officialName": "Republic of South Africa",
+  "tagline": "National departments of the Government of National Unity",
+  "population": "≈62 million",
+  "departmentsOnline": 18,
+  "languages": [
+    "English",
+    "isiZulu",
+    "isiXhosa",
+    "Afrikaans",
+    "Sepedi",
+    "Setswana",
+    "Sesotho",
+    "Xitsonga",
+    "siSwati",
+    "Tshivenda",
+    "isiNdebele"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Uses South Africa's national departments under the Government of National Unity",
+    "Names SARS, SASSA, NSFAS, Home Affairs and the NHLS",
+    "Routes by province and municipality, from Gauteng to the Northern Cape"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "higher-education",
+    "treasury",
+    "home-affairs",
+    "social"
+  ],
+  "nationalFocus": "SARS eFiling, Home Affairs identity documents, SASSA grants, NSFAS and the National Department of Health.",
+  "geo": {
+    "levels": [
+      "Province",
+      "Municipality",
+      "Place"
+    ],
+    "regions": [
+      {
+        "name": "Gauteng",
+        "districts": [
+          {
+            "name": "City of Johannesburg",
+            "areas": [
+              "Sandton",
+              "Soweto"
+            ]
+          },
+          {
+            "name": "City of Tshwane",
+            "areas": [
+              "Pretoria Central",
+              "Soshanguve"
+            ]
+          },
+          {
+            "name": "Ekurhuleni",
+            "areas": [
+              "Germiston",
+              "Kempton Park"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Western Cape",
+        "districts": [
+          {
+            "name": "City of Cape Town",
+            "areas": [
+              "Khayelitsha",
+              "Bellville"
+            ]
+          },
+          {
+            "name": "Cape Winelands",
+            "areas": [
+              "Stellenbosch",
+              "Paarl"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "KwaZulu-Natal",
+        "districts": [
+          {
+            "name": "eThekwini",
+            "areas": [
+              "Durban Central",
+              "Umlazi"
+            ]
+          },
+          {
+            "name": "uMgungundlovu",
+            "areas": [
+              "Pietermaritzburg",
+              "Howick"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eastern Cape",
+        "districts": [
+          {
+            "name": "Buffalo City",
+            "areas": [
+              "East London",
+              "Mdantsane"
+            ]
+          },
+          {
+            "name": "Nelson Mandela Bay",
+            "areas": [
+              "Gqeberha",
+              "Kariega"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Limpopo",
+        "districts": [
+          {
+            "name": "Capricorn",
+            "areas": [
+              "Polokwane",
+              "Mankweng"
+            ]
+          },
+          {
+            "name": "Vhembe",
+            "areas": [
+              "Thohoyandou",
+              "Musina"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mpumalanga",
+        "districts": [
+          {
+            "name": "Ehlanzeni",
+            "areas": [
+              "Mbombela",
+              "White River"
+            ]
+          },
+          {
+            "name": "Nkangala",
+            "areas": [
+              "Emalahleni",
+              "Middelburg"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "North West",
+        "districts": [
+          {
+            "name": "Bojanala",
+            "areas": [
+              "Rustenburg",
+              "Brits"
+            ]
+          },
+          {
+            "name": "Ngaka Modiri Molema",
+            "areas": [
+              "Mahikeng",
+              "Lichtenburg"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Free State",
+        "districts": [
+          {
+            "name": "Mangaung",
+            "areas": [
+              "Bloemfontein",
+              "Botshabelo"
+            ]
+          },
+          {
+            "name": "Fezile Dabi",
+            "areas": [
+              "Sasolburg",
+              "Kroonstad"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northern Cape",
+        "districts": [
+          {
+            "name": "Frances Baard",
+            "areas": [
+              "Kimberley"
+            ]
+          },
+          {
+            "name": "ZF Mgcawu",
+            "areas": [
+              "Upington",
+              "Kakamas"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic with a constitutionally independent judiciary. The president is head of state and government, elected by the National Assembly.",
+  "executive": "Checked 2 December 2026: Cyril Ramaphosa is president of South Africa and leads the Government of National Unity formed after the 2024 election. Paul Mashatile is deputy president. National departments sit in Pretoria.",
+  "repoDescription": "Citizen desk for South Africa following the national departments under President Cyril Ramaphosa, including SARS, SASSA, Home Affairs and the health department. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.gov.za/",
+    "https://www.sars.gov.za/",
+    "https://www.sassa.gov.za/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "National Department of Health",
+      "icon": "HeartPulse",
+      "description": "The national health department sets norms for public hospitals, the National Health Laboratory Service, the Office of Health Standards Compliance and the Ideal Clinic programme.",
+      "services": [
+        {
+          "name": "Ideal Clinic status",
+          "description": "Ideal Clinic status is handled by National Department of Health for a resident of South Africa."
+        },
+        {
+          "name": "National Health Laboratory Service result",
+          "description": "National Health Laboratory Service result is handled by National Department of Health for a resident of South Africa."
+        },
+        {
+          "name": "Office of Health Standards Compliance report",
+          "description": "Office of Health Standards Compliance report is handled by National Department of Health for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "Ideal Clinic status does not show the applicant in South Africa",
+        "National Health Laboratory Service result was sent to an office that does not handle it",
+        "The name on the identity paper does not match the National Department of Health record"
+      ],
+      "documentTips": [
+        "Start Ideal Clinic status only after the identity document matches the spelling held by National Department of Health.",
+        "Keep the receipt for National Health Laboratory Service result; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ideal Clinic status",
+          "steps": [
+            {
+              "title": "Confirm Ideal Clinic status",
+              "body": "Check that National Department of Health is the body that accepts Ideal Clinic status for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Ideal Clinic status. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Ideal Clinic status and save the reference number. Use it if you later ask about Office of Health Standards Compliance report."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Department of Basic Education",
+      "icon": "GraduationCap",
+      "description": "Basic Education runs the National Senior Certificate, school nutrition and the EMIS school master list. Provinces employ the teachers.",
+      "services": [
+        {
+          "name": "National Senior Certificate",
+          "description": "National Senior Certificate is handled by Department of Basic Education for a resident of South Africa."
+        },
+        {
+          "name": "EMIS school record",
+          "description": "EMIS school record is handled by Department of Basic Education for a resident of South Africa."
+        },
+        {
+          "name": "National School Nutrition Programme",
+          "description": "National School Nutrition Programme is handled by Department of Basic Education for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "National Senior Certificate does not show the applicant in South Africa",
+        "EMIS school record was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Basic Education record"
+      ],
+      "documentTips": [
+        "Start National Senior Certificate only after the identity document matches the spelling held by Department of Basic Education.",
+        "Keep the receipt for EMIS school record; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National Senior Certificate",
+          "steps": [
+            {
+              "title": "Confirm National Senior Certificate",
+              "body": "Check that Department of Basic Education is the body that accepts National Senior Certificate for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for National Senior Certificate. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit National Senior Certificate and save the reference number. Use it if you later ask about National School Nutrition Programme."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "higher-education",
+      "name": "Department of Higher Education and Training",
+      "icon": "University",
+      "description": "Universities, TVET colleges, NSFAS and the South African Qualifications Authority sit with higher education.",
+      "services": [
+        {
+          "name": "NSFAS application",
+          "description": "NSFAS application is handled by Department of Higher Education and Training for a resident of South Africa."
+        },
+        {
+          "name": "TVET college enrolment",
+          "description": "TVET college enrolment is handled by Department of Higher Education and Training for a resident of South Africa."
+        },
+        {
+          "name": "SAQA qualification verification",
+          "description": "SAQA qualification verification is handled by Department of Higher Education and Training for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "NSFAS application does not show the applicant in South Africa",
+        "TVET college enrolment was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Higher Education and Training record"
+      ],
+      "documentTips": [
+        "Start NSFAS application only after the identity document matches the spelling held by Department of Higher Education and Training.",
+        "Keep the receipt for TVET college enrolment; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NSFAS application",
+          "steps": [
+            {
+              "title": "Confirm NSFAS application",
+              "body": "Check that Department of Higher Education and Training is the body that accepts NSFAS application for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for NSFAS application. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit NSFAS application and save the reference number. Use it if you later ask about SAQA qualification verification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "treasury",
+      "name": "National Treasury",
+      "icon": "Banknote",
+      "description": "The National Treasury sets fiscal policy. The South African Revenue Service administers eFiling, customs and PAYE.",
+      "services": [
+        {
+          "name": "SARS eFiling",
+          "description": "SARS eFiling is handled by National Treasury for a resident of South Africa."
+        },
+        {
+          "name": "SARS customs declaration",
+          "description": "SARS customs declaration is handled by National Treasury for a resident of South Africa."
+        },
+        {
+          "name": "Tax clearance certificate",
+          "description": "Tax clearance certificate is handled by National Treasury for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "SARS eFiling does not show the applicant in South Africa",
+        "SARS customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the National Treasury record"
+      ],
+      "documentTips": [
+        "Start SARS eFiling only after the identity document matches the spelling held by National Treasury.",
+        "Keep the receipt for SARS customs declaration; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SARS eFiling",
+          "steps": [
+            {
+              "title": "Confirm SARS eFiling",
+              "body": "Check that National Treasury is the body that accepts SARS eFiling for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for SARS eFiling. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit SARS eFiling and save the reference number. Use it if you later ask about Tax clearance certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home-affairs",
+      "name": "Department of Home Affairs",
+      "icon": "Shield",
+      "description": "Home Affairs issues the smart ID card, passports and civil registration, including through eHomeAffairs.",
+      "services": [
+        {
+          "name": "Smart ID card",
+          "description": "Smart ID card is handled by Department of Home Affairs for a resident of South Africa."
+        },
+        {
+          "name": "South African passport",
+          "description": "South African passport is handled by Department of Home Affairs for a resident of South Africa."
+        },
+        {
+          "name": "Birth registration",
+          "description": "Birth registration is handled by Department of Home Affairs for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "Smart ID card does not show the applicant in South Africa",
+        "South African passport was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Home Affairs record"
+      ],
+      "documentTips": [
+        "Start Smart ID card only after the identity document matches the spelling held by Department of Home Affairs.",
+        "Keep the receipt for South African passport; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Smart ID card",
+          "steps": [
+            {
+              "title": "Confirm Smart ID card",
+              "body": "Check that Department of Home Affairs is the body that accepts Smart ID card for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Smart ID card. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Smart ID card and save the reference number. Use it if you later ask about Birth registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social",
+      "name": "Department of Social Development",
+      "icon": "HandHeart",
+      "description": "Social Development sets social-welfare policy. SASSA pays the older persons grant, child support grant and other social grants.",
+      "services": [
+        {
+          "name": "SASSA older persons grant",
+          "description": "SASSA older persons grant is handled by Department of Social Development for a resident of South Africa."
+        },
+        {
+          "name": "SASSA child support grant",
+          "description": "SASSA child support grant is handled by Department of Social Development for a resident of South Africa."
+        },
+        {
+          "name": "SASSA SRD grant review",
+          "description": "SASSA SRD grant review is handled by Department of Social Development for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "SASSA older persons grant does not show the applicant in South Africa",
+        "SASSA child support grant was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Social Development record"
+      ],
+      "documentTips": [
+        "Start SASSA older persons grant only after the identity document matches the spelling held by Department of Social Development.",
+        "Keep the receipt for SASSA child support grant; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SASSA older persons grant",
+          "steps": [
+            {
+              "title": "Confirm SASSA older persons grant",
+              "body": "Check that Department of Social Development is the body that accepts SASSA older persons grant for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for SASSA older persons grant. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit SASSA older persons grant and save the reference number. Use it if you later ask about SASSA SRD grant review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Department of Employment and Labour",
+      "icon": "Briefcase",
+      "description": "The department supervises the Unemployment Insurance Fund, the Compensation Fund and labour inspection.",
+      "services": [
+        {
+          "name": "UIF uFiling",
+          "description": "UIF uFiling is handled by Department of Employment and Labour for a resident of South Africa."
+        },
+        {
+          "name": "Compensation Fund claim",
+          "description": "Compensation Fund claim is handled by Department of Employment and Labour for a resident of South Africa."
+        },
+        {
+          "name": "Labour inspection complaint",
+          "description": "Labour inspection complaint is handled by Department of Employment and Labour for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "UIF uFiling does not show the applicant in South Africa",
+        "Compensation Fund claim was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Employment and Labour record"
+      ],
+      "documentTips": [
+        "Start UIF uFiling only after the identity document matches the spelling held by Department of Employment and Labour.",
+        "Keep the receipt for Compensation Fund claim; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File UIF uFiling",
+          "steps": [
+            {
+              "title": "Confirm UIF uFiling",
+              "body": "Check that Department of Employment and Labour is the body that accepts UIF uFiling for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for UIF uFiling. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit UIF uFiling and save the reference number. Use it if you later ask about Labour inspection complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Department of Justice and Constitutional Development",
+      "icon": "Scale",
+      "description": "Justice runs the courts, the Master's Office and coordination with Legal Aid South Africa.",
+      "services": [
+        {
+          "name": "Master's Office estate",
+          "description": "Master's Office estate is handled by Department of Justice and Constitutional Development for a resident of South Africa."
+        },
+        {
+          "name": "Court online filing",
+          "description": "Court online filing is handled by Department of Justice and Constitutional Development for a resident of South Africa."
+        },
+        {
+          "name": "Legal Aid South Africa application",
+          "description": "Legal Aid South Africa application is handled by Department of Justice and Constitutional Development for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "Master's Office estate does not show the applicant in South Africa",
+        "Court online filing was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Justice and Constitutional Development record"
+      ],
+      "documentTips": [
+        "Start Master's Office estate only after the identity document matches the spelling held by Department of Justice and Constitutional Development.",
+        "Keep the receipt for Court online filing; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Master's Office estate",
+          "steps": [
+            {
+              "title": "Confirm Master's Office estate",
+              "body": "Check that Department of Justice and Constitutional Development is the body that accepts Master's Office estate for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Master's Office estate. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Master's Office estate and save the reference number. Use it if you later ask about Legal Aid South Africa application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "police",
+      "name": "South African Police Service",
+      "icon": "Shield",
+      "description": "The SAPS is the national police service, reporting through the police ministry, and issues clearance certificates and firearm files.",
+      "services": [
+        {
+          "name": "SAPS crime report",
+          "description": "SAPS crime report is handled by South African Police Service for a resident of South Africa."
+        },
+        {
+          "name": "Police clearance certificate",
+          "description": "Police clearance certificate is handled by South African Police Service for a resident of South Africa."
+        },
+        {
+          "name": "Firearm licence application",
+          "description": "Firearm licence application is handled by South African Police Service for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "SAPS crime report does not show the applicant in South Africa",
+        "Police clearance certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the South African Police Service record"
+      ],
+      "documentTips": [
+        "Start SAPS crime report only after the identity document matches the spelling held by South African Police Service.",
+        "Keep the receipt for Police clearance certificate; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SAPS crime report",
+          "steps": [
+            {
+              "title": "Confirm SAPS crime report",
+              "body": "Check that South African Police Service is the body that accepts SAPS crime report for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for SAPS crime report. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit SAPS crime report and save the reference number. Use it if you later ask about Firearm licence application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Department of Transport",
+      "icon": "Bus",
+      "description": "Transport policy, the Road Traffic Management Corporation, SANRAL and PRASA sit in this cluster.",
+      "services": [
+        {
+          "name": "Driving licence at RTMC",
+          "description": "Driving licence at RTMC is handled by Department of Transport for a resident of South Africa."
+        },
+        {
+          "name": "AARTO infringement",
+          "description": "AARTO infringement is handled by Department of Transport for a resident of South Africa."
+        },
+        {
+          "name": "PRASA rail claim",
+          "description": "PRASA rail claim is handled by Department of Transport for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "Driving licence at RTMC does not show the applicant in South Africa",
+        "AARTO infringement was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Transport record"
+      ],
+      "documentTips": [
+        "Start Driving licence at RTMC only after the identity document matches the spelling held by Department of Transport.",
+        "Keep the receipt for AARTO infringement; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driving licence at RTMC",
+          "steps": [
+            {
+              "title": "Confirm Driving licence at RTMC",
+              "body": "Check that Department of Transport is the body that accepts Driving licence at RTMC for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Driving licence at RTMC. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Driving licence at RTMC and save the reference number. Use it if you later ask about PRASA rail claim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "water",
+      "name": "Department of Water and Sanitation",
+      "icon": "Zap",
+      "description": "Water-use licences, the Blue Drop drinking-water programme and national water resources are this department's field.",
+      "services": [
+        {
+          "name": "Water use licence",
+          "description": "Water use licence is handled by Department of Water and Sanitation for a resident of South Africa."
+        },
+        {
+          "name": "Blue Drop result",
+          "description": "Blue Drop result is handled by Department of Water and Sanitation for a resident of South Africa."
+        },
+        {
+          "name": "Municipal water query",
+          "description": "Municipal water query is handled by Department of Water and Sanitation for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "Water use licence does not show the applicant in South Africa",
+        "Blue Drop result was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Water and Sanitation record"
+      ],
+      "documentTips": [
+        "Start Water use licence only after the identity document matches the spelling held by Department of Water and Sanitation.",
+        "Keep the receipt for Blue Drop result; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Water use licence",
+          "steps": [
+            {
+              "title": "Confirm Water use licence",
+              "body": "Check that Department of Water and Sanitation is the body that accepts Water use licence for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Water use licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Water use licence and save the reference number. Use it if you later ask about Municipal water query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minerals",
+      "name": "Department of Mineral and Petroleum Resources",
+      "icon": "Mountain",
+      "description": "Mining rights, petroleum regulation and the Samrad-style application track sit with this department.",
+      "services": [
+        {
+          "name": "Mining right application",
+          "description": "Mining right application is handled by Department of Mineral and Petroleum Resources for a resident of South Africa."
+        },
+        {
+          "name": "Petroleum licence query",
+          "description": "Petroleum licence query is handled by Department of Mineral and Petroleum Resources for a resident of South Africa."
+        },
+        {
+          "name": "Social and labour plan",
+          "description": "Social and labour plan is handled by Department of Mineral and Petroleum Resources for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "Mining right application does not show the applicant in South Africa",
+        "Petroleum licence query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Mineral and Petroleum Resources record"
+      ],
+      "documentTips": [
+        "Start Mining right application only after the identity document matches the spelling held by Department of Mineral and Petroleum Resources.",
+        "Keep the receipt for Petroleum licence query; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Mining right application",
+          "steps": [
+            {
+              "title": "Confirm Mining right application",
+              "body": "Check that Department of Mineral and Petroleum Resources is the body that accepts Mining right application for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Mining right application. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Mining right application and save the reference number. Use it if you later ask about Social and labour plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Department of Forestry, Fisheries and the Environment",
+      "icon": "Trees",
+      "description": "Environmental authorisations, fisheries permits and protected areas are this department's mandate.",
+      "services": [
+        {
+          "name": "Environmental authorisation",
+          "description": "Environmental authorisation is handled by Department of Forestry, Fisheries and the Environment for a resident of South Africa."
+        },
+        {
+          "name": "Fishing permit",
+          "description": "Fishing permit is handled by Department of Forestry, Fisheries and the Environment for a resident of South Africa."
+        },
+        {
+          "name": "Waste management licence",
+          "description": "Waste management licence is handled by Department of Forestry, Fisheries and the Environment for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "Environmental authorisation does not show the applicant in South Africa",
+        "Fishing permit was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Forestry, Fisheries and the Environment record"
+      ],
+      "documentTips": [
+        "Start Environmental authorisation only after the identity document matches the spelling held by Department of Forestry, Fisheries and the Environment.",
+        "Keep the receipt for Fishing permit; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental authorisation",
+          "steps": [
+            {
+              "title": "Confirm Environmental authorisation",
+              "body": "Check that Department of Forestry, Fisheries and the Environment is the body that accepts Environmental authorisation for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Environmental authorisation. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Environmental authorisation and save the reference number. Use it if you later ask about Waste management licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cogta",
+      "name": "Department of Cooperative Governance and Traditional Affairs",
+      "icon": "Building2",
+      "description": "COGTA works with provinces and municipalities on the Municipal Infrastructure Grant, disaster grants and traditional leadership.",
+      "services": [
+        {
+          "name": "Municipal Infrastructure Grant",
+          "description": "Municipal Infrastructure Grant is handled by Department of Cooperative Governance and Traditional Affairs for a resident of South Africa."
+        },
+        {
+          "name": "Disaster relief grant",
+          "description": "Disaster relief grant is handled by Department of Cooperative Governance and Traditional Affairs for a resident of South Africa."
+        },
+        {
+          "name": "Traditional council recognition",
+          "description": "Traditional council recognition is handled by Department of Cooperative Governance and Traditional Affairs for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "Municipal Infrastructure Grant does not show the applicant in South Africa",
+        "Disaster relief grant was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Cooperative Governance and Traditional Affairs record"
+      ],
+      "documentTips": [
+        "Start Municipal Infrastructure Grant only after the identity document matches the spelling held by Department of Cooperative Governance and Traditional Affairs.",
+        "Keep the receipt for Disaster relief grant; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Municipal Infrastructure Grant",
+          "steps": [
+            {
+              "title": "Confirm Municipal Infrastructure Grant",
+              "body": "Check that Department of Cooperative Governance and Traditional Affairs is the body that accepts Municipal Infrastructure Grant for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Municipal Infrastructure Grant. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Municipal Infrastructure Grant and save the reference number. Use it if you later ask about Traditional council recognition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Department of Agriculture",
+      "icon": "Wheat",
+      "description": "After the 2024 split, agriculture is its own department, covering farmer support, veterinary export certificates and biosecurity.",
+      "services": [
+        {
+          "name": "Farmer register",
+          "description": "Farmer register is handled by Department of Agriculture for a resident of South Africa."
+        },
+        {
+          "name": "Veterinary export certificate",
+          "description": "Veterinary export certificate is handled by Department of Agriculture for a resident of South Africa."
+        },
+        {
+          "name": "Biosecurity notice",
+          "description": "Biosecurity notice is handled by Department of Agriculture for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "Farmer register does not show the applicant in South Africa",
+        "Veterinary export certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Agriculture record"
+      ],
+      "documentTips": [
+        "Start Farmer register only after the identity document matches the spelling held by Department of Agriculture.",
+        "Keep the receipt for Veterinary export certificate; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer register",
+          "steps": [
+            {
+              "title": "Confirm Farmer register",
+              "body": "Check that Department of Agriculture is the body that accepts Farmer register for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Farmer register. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Farmer register and save the reference number. Use it if you later ask about Biosecurity notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "land",
+      "name": "Department of Land Reform and Rural Development",
+      "icon": "Home",
+      "description": "Restitution, tenure and rural development are this department's work, separate from agriculture since the 2024 reconfiguration.",
+      "services": [
+        {
+          "name": "Land restitution claim",
+          "description": "Land restitution claim is handled by Department of Land Reform and Rural Development for a resident of South Africa."
+        },
+        {
+          "name": "Tenure security query",
+          "description": "Tenure security query is handled by Department of Land Reform and Rural Development for a resident of South Africa."
+        },
+        {
+          "name": "Rural development project",
+          "description": "Rural development project is handled by Department of Land Reform and Rural Development for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "Land restitution claim does not show the applicant in South Africa",
+        "Tenure security query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Land Reform and Rural Development record"
+      ],
+      "documentTips": [
+        "Start Land restitution claim only after the identity document matches the spelling held by Department of Land Reform and Rural Development.",
+        "Keep the receipt for Tenure security query; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Land restitution claim",
+          "steps": [
+            {
+              "title": "Confirm Land restitution claim",
+              "body": "Check that Department of Land Reform and Rural Development is the body that accepts Land restitution claim for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Land restitution claim. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Land restitution claim and save the reference number. Use it if you later ask about Rural development project."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "trade",
+      "name": "Department of Trade, Industry and Competition",
+      "icon": "Factory",
+      "description": "CIPC company registration, ITAC tariff investigations and B-BBEE verification policy sit here.",
+      "services": [
+        {
+          "name": "CIPC company registration",
+          "description": "CIPC company registration is handled by Department of Trade, Industry and Competition for a resident of South Africa."
+        },
+        {
+          "name": "ITAC tariff application",
+          "description": "ITAC tariff application is handled by Department of Trade, Industry and Competition for a resident of South Africa."
+        },
+        {
+          "name": "B-BBEE affidavit",
+          "description": "B-BBEE affidavit is handled by Department of Trade, Industry and Competition for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "CIPC company registration does not show the applicant in South Africa",
+        "ITAC tariff application was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Trade, Industry and Competition record"
+      ],
+      "documentTips": [
+        "Start CIPC company registration only after the identity document matches the spelling held by Department of Trade, Industry and Competition.",
+        "Keep the receipt for ITAC tariff application; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CIPC company registration",
+          "steps": [
+            {
+              "title": "Confirm CIPC company registration",
+              "body": "Check that Department of Trade, Industry and Competition is the body that accepts CIPC company registration for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for CIPC company registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit CIPC company registration and save the reference number. Use it if you later ask about B-BBEE affidavit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "public-works",
+      "name": "Department of Public Works and Infrastructure",
+      "icon": "Building2",
+      "description": "The department runs the Expanded Public Works Programme and the state's property portfolio.",
+      "services": [
+        {
+          "name": "EPWP opportunity",
+          "description": "EPWP opportunity is handled by Department of Public Works and Infrastructure for a resident of South Africa."
+        },
+        {
+          "name": "State property query",
+          "description": "State property query is handled by Department of Public Works and Infrastructure for a resident of South Africa."
+        },
+        {
+          "name": "Infrastructure project notice",
+          "description": "Infrastructure project notice is handled by Department of Public Works and Infrastructure for a resident of South Africa."
+        }
+      ],
+      "commonIssues": [
+        "EPWP opportunity does not show the applicant in South Africa",
+        "State property query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Public Works and Infrastructure record"
+      ],
+      "documentTips": [
+        "Start EPWP opportunity only after the identity document matches the spelling held by Department of Public Works and Infrastructure.",
+        "Keep the receipt for State property query; local counters in South Africa ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File EPWP opportunity",
+          "steps": [
+            {
+              "title": "Confirm EPWP opportunity",
+              "body": "Check that Department of Public Works and Infrastructure is the body that accepts EPWP opportunity for a resident of South Africa, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for EPWP opportunity. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit EPWP opportunity and save the reference number. Use it if you later ask about Infrastructure project notice."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
